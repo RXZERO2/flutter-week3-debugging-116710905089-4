@@ -1,7 +1,7 @@
 # Week 3 — Flutter UI Debug Report
 
 **Student ID:** [116710905089-4]  
-**Repository URL:** [ใส่ลิงก์ Public GitHub Repository ของคุณ]  
+**Repository URL:** [(https://github.com/RXZERO2/flutter-week3-debugging-116710905089-4.git)]  
 **AI assistance used?** Yes. ใช้ AI เป็นผู้ช่วยแนะนำแนวทางการหาจุดผิดของ Layout และ Property ใน Flutter (`CrossAxisAlignment`, `Expanded`, `BoxDecoration`, `TextOverflow.ellipsis`) รวมถึงช่วยตรวจสอบความครบถ้วนตามโจทย์ ลงมือทำ ทดสอบรันผลลัพธ์จริงบน Chrome และตรวจสอบความถูกต้องผ่าน 
 
 
